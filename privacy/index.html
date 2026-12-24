@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HourlyStepsの歩数・履歴・通知診断情報の取得目的、端末内保存、端末間連携、任意共有および削除方法を説明します。">
+  <meta name="robots" content="noindex, nofollow">
+  <title>プライバシーポリシー | HourlySteps</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">◔</span>HourlySteps</a>
+      <nav class="site-nav" aria-label="メインナビゲーション">
+        <a href="../index.html">紹介</a><a href="../support/index.html">使い方・サポート</a><a href="index.html" aria-current="page">プライバシー</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="container">
+    <article class="reading">
+      <p class="eyebrow">Privacy</p>
+      <h1>プライバシーポリシー</h1>
+      <p class="meta" id="policy-dates">対象：HourlySteps Ver.3.0／Build 4<br>改訂日：<time datetime="2026-12-24">2026年12月24日</time><br>公開日・施行日：<time datetime="2026-12-24">2026年12月24日</time></p>
+      <p>本ポリシーは、HourlyStepsが歩数などの情報をどのように取得・保存・連携し、利用者がどのように共有や削除を行えるかを説明するものです。</p>
+      <div class="note">
+        <p>アプリが独自サーバーに歩数や診断情報を自動送信する機能はありません。iPhoneとApple Watchの連携、利用者が選ぶ外部共有、OSによるバックアップは、それぞれ別の処理です。</p>
+      </div>
+      <nav class="toc" aria-label="このページの目次">
+        <h2>このページの内容</h2>
+        <ul>
+          <li><a href="#data">取得する情報と目的</a></li>
+          <li><a href="#storage">保存場所・保持期間</a></li>
+          <li><a href="#connection">端末間の連携</a></li>
+          <li><a href="#diagnostics">任意の診断と外部共有</a></li>
+          <li><a href="#deletion">許可の撤回・削除</a></li>
+          <li><a href="#contact">運営者・問い合わせ先</a></li>
+        </ul>
+      </nav>
+      <section id="data">
+        <h2>取得する情報と利用目的</h2>
+        <dl>
+          <dt>歩数と歩数が属する日付・時間帯</dt>
+          <dd>選択したiPhoneまたはApple Watchのモーション・フィットネス機能（Core Motion）から取得します。現在時間帯の歩数、目標達成状況、時間帯別履歴、当日の総歩数、過去7日間の集計表示に使います。Watchでは未達リマインダーの取消や達成時の振動にも使います。</dd>
+          <dt>設定</dt>
+          <dd>歩数ソース、目標歩数、対象時間、Watchの通知時刻、達成時の振動、診断記録の有効・無効などを保存し、利用者が選んだ動作を再起動後も維持します。</dd>
+          <dt>通知・接続の診断情報（記録を有効にした場合）</dt>
+          <dd>端末種別、アプリのバージョン・ビルド、OSバージョン、通知識別子、予約・取消・配信に関する取得可能な情報、対象時間帯の歩数・取得時刻、達成認識時刻、アプリ実行状態、バックグラウンド処理、接続状態、エラー、実装識別情報などを保存します。不具合の原因確認に使います。通知識別子や要求IDは処理を照合するためのもので、端末固有IDではありません。</dd>
+        </dl>
+        <p>氏名・位置情報・端末固有IDを取得する機能はありません。選択ソースの歩数表示をHealthKitの全デバイス合算値で上書きせず、HealthKitへの書き込みも行いません。ヘルスケアの生データを診断情報へ保存する機能はありません。</p>
+      </section>
+      <section id="storage">
+        <h2>保存場所と保持期間</h2>
+        <p>アプリ独自の保存は端末内の設定保存領域（UserDefaults）を使用します。Watch本体とコンプリケーションは、同じ端末内のApp Group共有領域も利用します。</p>
+        <div class="table-wrap">
+          <table class="retention-table">
+            <caption>アプリ内で保持する主な情報</caption>
+            <thead><tr><th scope="col">情報</th><th scope="col">保存・保持の方針</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">時間帯別歩数・日別総歩数</th><td>iPhone内に日付・歩数ソース別で保存し、最大400日分を保持する設計です。読み込み・保存時に保持範囲外を整理します。画面の週間表示は今日を含む過去7日間です。未取得・取得失敗などにより保存されない日や時間帯もあります。</td></tr>
+              <tr><th scope="row">Watchの最新歩数・履歴</th><td>Watch内に最新の正常な当日履歴や現在時間帯の表示用情報を保持します。iPhoneへの同期用として使い、更新時に置き換えます。Watch内に400日分を保存する方式ではありません。</td></tr>
+              <tr><th scope="row">Watch通知の達成確認情報</th><td>取消済み通知が復活しないための状態を保存します。整理時に当日・前日の範囲、最大48時間帯分へ制限します。コンプリケーションの達成確認情報も当日・前日を対象に最大48件です。</td></tr>
+              <tr><th scope="row">任意の通知診断</th><td>端末ごとにイベント最大200件・約72時間、保存容量最大128 KiBへ制限します。直近の時間帯別計測情報は最大48件、通知予定時点の遡及照会結果は最大64件です。重要な記録を優先しますが、件数・容量制限で早く省略される場合があります。</td></tr>
+              <tr><th scope="row">利用者が取得を要求したWatch診断</th><td>要求は最大2時間保留します。取得したレポートはiPhone側で約72時間、有効な取得結果として扱います。</td></tr>
+              <tr><th scope="row">設定・連携の状態</th><td>設定は変更・初期化またはアプリデータの削除まで保持します。接続確認、設定の反映確認、更新要求などに必要な状態も端末内に保存します。</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>保持期間の整理はアプリが読み出し・記録・共有などの処理を行う機会に実行します。時刻だけを理由に常時起動して物理削除する方式ではありません。診断をOFFにしても既存の診断はその操作だけで全消去されず、保存領域に残る場合があります。すぐに消去する場合は「診断情報を消去」を使ってください。</p>
+      </section>
+      <section id="connection">
+        <h2>iPhoneとApple Watchのデータ連携</h2>
+        <p>AppleのWatchConnectivityを使用し、Watchの現在時間帯の歩数、時間帯別履歴、日別総歩数、集計・更新時刻などをiPhoneへ連携します。iPhoneからWatchへは設定や更新要求、設定反映の確認要求などを送ります。未接続時にはOSの仕組みで遅れて届く場合があります。</p>
+        <p>診断記録のON/OFF・消去指示は端末間で連携します。Watch診断レポートの収集・転送は、利用者が取得や共有を要求した場合に行います。外部サーバーへの自動送信とは異なります。端末間の通信方法や経路はAppleの仕組みによって管理されます。</p>
+      </section>
+      <section id="diagnostics">
+        <h2>診断記録と、利用者が選ぶ外部共有</h2>
+        <p>「Watch通知診断を記録」は初期状態でOFFです。有効にした場合だけ新しい詳細診断を記録します。OFFへの変更はWatchへの反映に時間がかかる場合があります。</p>
+        <p>「診断情報を共有」では、共有内容をアプリ内で確認した後、コピーまたはOSの共有画面から送信先を選べます。共有画面を開くだけで運営者に自動送信されるものではありません。共有内容には時間帯別の活動が含まれるため、内容と送信先を確認してください。</p>
+        <p>選択したメール・メッセージ・ファイル保存先などでの取り扱いには、各サービスのポリシーが適用されます。共有後のコピーは、アプリ内の診断消去では削除されません。</p>
+        <p>運営者へ任意に共有された診断情報は、<strong>不具合調査と問い合わせ対応のみに使用します。</strong>受領した診断情報は、<strong>原則として受領日から30日以内に削除します。</strong>この期間は、アプリが端末内に保持する診断情報の「約72時間」とは別です。</p>
+        <p>運営者が受領した診断情報の削除依頼は、<a href="mailto:hourlysteps@gmail.com">hourlysteps@gmail.com</a>で受け付けます。件名に「診断情報の削除依頼」と記載し、共有日や該当する問い合わせなど、対象を識別するために必要な情報をお知らせください。診断情報全体を改めて送る必要はありません。</p>
+      </section>
+      <section id="third-parties">
+        <h2>広告・分析SDK・外部への自動送信</h2>
+        <p>HourlyStepsには広告表示、第三者の分析SDK、開発者独自サーバーへの歩数・診断情報の自動送信機能はありません。広告や行動分析のために歩数を第三者へ送ることもありません。</p>
+        <p>AppleによるOS・App Store・TestFlightの診断や配布に関する情報の取り扱いは、利用者のApple側の設定と<a href="https://www.apple.com/jp/legal/privacy/">Appleのプライバシーポリシー</a>に従います。アプリ独自の診断共有とは区別されます。</p>
+        <p>このサポートサイトにも解析タグ・外部フォント・広告は組み込んでいません。GitHub Pagesで公開した場合、サイト閲覧時の通信情報は配信事業者GitHubの取り扱い対象になります。詳しくは<a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHubのプライバシーステートメント</a>をご確認ください。サイト閲覧に伴う通信と、アプリの歩数送信は別です。</p>
+      </section>
+      <section id="deletion">
+        <h2>許可の撤回とデータの削除</h2>
+        <dl>
+          <dt>歩数取得の許可を取り消す</dt>
+          <dd>iPhoneまたはWatchの設定から、HourlyStepsのモーション・フィットネスへのアクセス許可を変更できます。OSバージョンによって項目の場所が異なります。許可の取消だけでは保存済み履歴は削除されません。</dd>
+          <dt>診断を停止・消去する</dt>
+          <dd>iPhoneの「設定」内で「Watch通知診断を記録」をOFFにすると新しい記録を停止できます。「診断情報を消去」でiPhone内の診断と収集済みWatchレポートを消去し、Watchへも消去を指示します。Watchが未接続の場合は、次の接続時に反映されます。歩数履歴や達成状態は消去しません。</dd>
+          <dt>設定を初期化する</dt>
+          <dd>アプリ内の「初期設定に戻す」で設定を初期値へ戻します。歩数履歴を一括削除する機能ではありません。</dd>
+          <dt>歩数履歴を含むアプリデータを削除する</dt>
+          <dd>現在、アプリ内に歩数履歴の一括削除ボタンはありません。端末上のアプリデータを削除する場合は、iPhoneとApple Watchの両方からHourlyStepsを削除してください。iPhoneの「Appを取り除く」はデータを残す操作のため区別してください。共有領域やバックアップの扱いはOSに依存します。</dd>
+        </dl>
+        <p>アプリ削除は、OSが管理する元の歩数データやヘルスケアのデータを削除する操作ではありません。再インストール後、許可を与えると取得可能な過去の歩数が再集計される場合があります。共有先に保存した診断情報は共有先で削除してください。運営者が受領した診断情報の削除は、<a href="mailto:hourlysteps@gmail.com">hourlysteps@gmail.com</a>へ依頼できます。アプリ内の消去やアプリ削除だけでは、運営者へ送信済みのコピーは削除されません。</p>
+      </section>
+      <section id="backup">
+        <h2>OSのバックアップについて</h2>
+        <p>アプリは独自のクラウドバックアップ機能を持ちません。ただし、端末内の保存情報がiCloudやコンピュータへのOSバックアップに含まれる可能性があります。含まれる範囲、保存期間、復元・削除方法はOSと利用者のバックアップ設定に依存します。</p>
+        <p>端末からアプリを削除しても、既存のバックアップや他方の端末のコピーが同時に消えるとは限りません。必要に応じて、Appleの案内に従いバックアップも確認してください。</p>
+      </section>
+      <section id="contact">
+        <h2>運営者・問い合わせ先</h2>
+        <dl>
+          <dt>運営者</dt>
+          <dd>HourlySteps 開発・運営</dd>
+          <dt>問い合わせ・診断情報の削除依頼</dt>
+          <dd><a href="mailto:hourlysteps@gmail.com">hourlysteps@gmail.com</a></dd>
+          <dt>受領した診断情報の取り扱い</dt>
+          <dd>不具合調査と問い合わせ対応のみに使用し、原則として受領日から30日以内に削除します。</dd>
+        </dl>
+        <p>メールリンクからお使いのメールソフトを開けます。開かない場合は、上記アドレスをコピーしてご利用ください。リンクを選ぶだけで診断情報が送信されることはありません。</p>
+        <p>運営者にメールを送ると、返信先メールアドレスや本文が運営者に届き、返信と問い合わせ対応に使用します。診断情報の送付は任意です。このWebページがメールアドレスや本文を自動収集・送信するものではありません。</p>
+        <p><a href="../support/index.html#contact">サポート・問い合わせの案内</a></p>
+      </section>
+      <section id="revisions">
+        <h2>本ポリシーの改訂</h2>
+        <p>本ポリシーは、本Webサイトの初回公開日から施行します。改訂日は2026年12月24日です。機能や情報の取り扱いが変わった場合は本ページを更新し、改訂日を明記します。</p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav class="footer-links" aria-label="フッターナビゲーション"><a href="../index.html">紹介</a><a href="../support/index.html">使い方・サポート</a><a href="index.html">プライバシーポリシー</a><a href="../support/index.html#contact">お問い合わせ</a></nav>
+    <p>運営：HourlySteps 開発・運営</p>
+  </div></footer>
+</body>
+</html>
