@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="HourlyStepsの使い方、Apple Watchへのインストール、歩数ソース、通知の制限、歩数更新、診断情報の共有、データ削除を案内します。">
+  <meta name="robots" content="noindex, nofollow">
+  <title>使い方・サポート | HourlySteps</title>
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+  <header class="site-header"><div class="container header-inner">
+    <a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">◔</span>HourlySteps</a>
+    <nav class="site-nav" aria-label="メインナビゲーション"><a href="../index.html">紹介</a><a href="index.html" aria-current="page">使い方・サポート</a><a href="../privacy/index.html">プライバシー</a></nav>
+  </div></header>
+  <main id="main" class="container">
+    <article class="reading">
+      <p class="eyebrow">Support</p>
+      <h1>使い方・サポート</h1>
+      <p class="lead">はじめての設定から、歩数や通知が気になるときの確認方法まで。</p>
+      <p class="meta">HourlySteps Ver.3.0／Build 4の機能に基づく案内です。OSによって操作名や画面が異なる場合があります。</p>
+      <nav class="toc" aria-label="このページの目次">
+        <h2>確認したいこと</h2>
+        <ul>
+          <li><a href="#getting-started">はじめに・Watchへのインストール</a></li>
+          <li><a href="#permissions">アクセス許可</a></li>
+          <li><a href="#basics">基本の使い方・初期設定</a></li>
+          <li><a href="#sources">歩数ソースの選択</a></li>
+          <li><a href="#notifications">50分の通知と制限</a></li>
+          <li><a href="#refresh">歩数が更新されないとき</a></li>
+          <li><a href="#widgets">コンプリケーション・Smart Stack</a></li>
+          <li><a href="#diagnostics">Watch通知診断の取得・共有</a></li>
+          <li><a href="#reset">設定の初期化・データ削除</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+      </nav>
+      <section id="getting-started">
+        <h2>はじめに</h2>
+        <p>iPhoneはiOS 26.5以降、Apple WatchはwatchOS 26.5以降に対応しています。各OSに対応する端末をご利用ください。iPhone単独で歩数の表示はできますが、未達リマインダーはApple Watch側だけの機能です。</p>
+        <h3>Apple Watchにインストールする</h3>
+        <ol>
+          <li>HourlyStepsをiPhoneにインストールします。</li>
+          <li>ペアリング済みiPhoneの「Watch」アプリを開き、「マイウォッチ」でHourlyStepsがインストールされているか確認します。</li>
+          <li>「利用可能なApp」に表示される場合は、HourlyStepsの「インストール」を選びます。</li>
+          <li>WatchでHourlyStepsを開き、歩数へのアクセスや通知の確認画面が出た場合は、利用したい機能を許可します。</li>
+        </ol>
+        <p>対応アプリは自動でWatchにインストールされる場合もあります。<a href="https://support.apple.com/ja-jp/109023">Apple公式：Apple Watchにアプリをダウンロードする</a></p>
+        <p>Watchの歩数計測・未達通知はWatch側で動作し、常時iPhoneに接続しておく必要はありません。iPhoneは詳しい履歴表示や設定変更、同期の確認に使います。</p>
+      </section>
+      <section id="permissions">
+        <h2>必要なアクセス許可</h2>
+        <dl>
+          <dt>モーションとフィットネス</dt>
+          <dd>歩数を取得するために必要です。iPhoneソースではiPhone、WatchソースではWatch側のアクセス許可を確認してください。iPhoneでは「設定」の「プライバシーとセキュリティ」内にある「モーションとフィットネス」などから確認できます。</dd>
+          <dt>Apple Watchの通知</dt>
+          <dd>Watchで未達リマインダーを受け取るために許可します。WatchまたはiPhoneの「Watch」アプリの通知設定を確認してください。集中モードや通知の設定によって、表示が抑制・遅延する場合があります。</dd>
+          <dt>ヘルスケアの設定について</dt>
+          <dd>現在の歩数画面は選択した端末のモーション機能を使い、HealthKitの全デバイス合算値をiPhone歩数として代用しません。ヘルスケアへの書き込みも行いません。以前のバージョンで許可した設定項目がOS側に残っている場合があります。</dd>
+        </dl>
+        <p>iPhoneの未達通知機能は廃止済みです。現在のiPhoneアプリは、その機能のための新しい通知許可を要求しません。</p>
+      </section>
+      <section id="basics">
+        <h2>基本の使い方</h2>
+        <p>Watchを装着するか、iPhoneソースの場合はiPhoneを持って歩きます。アプリを開くと、現在時間帯の歩数、目標までの進み具合、残り歩数を確認できます。正時には次の時間帯へ切り替わります。</p>
+        <p>iPhoneでは今日の時間帯別履歴・総歩数・達成率と、今日を含む過去7日間の達成状況を確認できます。Watchの値は同期後に反映されるため、常に両端末が同じ瞬間に更新されるとは限りません。</p>
+        <div class="table-wrap"><table>
+          <caption>初期設定と変更できる範囲</caption>
+          <thead><tr><th scope="col">設定</th><th scope="col">初期値</th><th scope="col">変更範囲</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1時間の目標</th><td>250歩</td><td>100〜500歩（25歩刻み）</td></tr>
+            <tr><th scope="row">Watch通知時刻</th><td>毎時50分</td><td>毎時45〜55分</td></tr>
+            <tr><th scope="row">対象時間</th><td>8時台〜20時台</td><td>開始6〜10時、終了17〜21時</td></tr>
+            <tr><th scope="row">達成時の振動</th><td>ON</td><td>ON／OFF</td></tr>
+            <tr><th scope="row">今日の総歩数目標</th><td>8,000歩</td><td>3,000〜15,000歩（500歩刻み）</td></tr>
+          </tbody>
+        </table></div>
+        <p>設定変更はiPhoneのアプリ内「設定」から行います。終了時刻が20時なら20時台も対象です。初期値では20:50の通知まで含みます。</p>
+        <p>達成時の振動は、Watchアプリがライブの歩数更新で初めて目標に達したときに行います。休止中に達成し、後から履歴で判明した場合は、遅れて振動する動作にはしていません。</p>
+      </section>
+      <section id="sources">
+        <h2>歩数ソースを選ぶ</h2>
+        <p>iPhoneのアプリ内「設定」から「歩数ソース」を開きます。</p>
+        <dl>
+          <dt>自動</dt>
+          <dd>ペアリングされたApple WatchにWatchアプリが入っている場合はWatchを優先し、それ以外ではiPhoneを使います。Watchの電源OFFや一時的な未接続だけで、必ずiPhoneへ切り替わるわけではありません。</dd>
+          <dt>Apple Watch</dt>
+          <dd>Watchの歩数を表示します。接続できないときは、最後に受信した値が残る場合があります。「最終更新」などの時刻も確認してください。</dd>
+          <dt>iPhone</dt>
+          <dd>iPhone自身の歩数を表示します。Watchの歩数やHealthKitの合算値で補いません。iPhoneを持たずに歩いた分は、iPhone側の歩数に含まれない場合があります。</dd>
+        </dl>
+        <div class="note">
+          <p><strong>「iPhone」を選ぶとApple Watchの未達通知も停止します。</strong>iPhoneからも未達通知は出ません。</p>
+          <p>設定の送信だけではWatchへの反映完了を意味しません。「Watch設定の反映を確認」を使い、必要なら両方のアプリを開いて反映状況を確認してください。Watchが休止中・未接続の場合、以前の予約がすぐに消えないことがあります。</p>
+        </div>
+        <p>ソースを切り替える際は新しい取得結果を待ちます。以前のソースの歩数を新しいソースの値としてそのまま表示する方式ではありません。</p>
+      </section>
+      <section id="notifications">
+        <h2>50分の通知の仕組みと制限</h2>
+        <p>Watchは、対象時間帯の通知を数日先まであらかじめ予約します。その時間帯の目標達成を正しく確認できたときに、該当する予約と通知センター内の通知を取り消します。歩数を取得できないことだけを理由に通知を消す方式ではありません。</p>
+        <p>OSが決まった時刻にアプリを動かす保証はありません。Watchアプリが休止している間に達成し、取消の実行機会がなければ、達成済みでも通知される場合があります。コンプリケーションの更新時刻と、アプリ本体が達成を認識する時刻が一致するとも限りません。</p>
+        <p>通知の配信・表示も、OSの判断や集中モード、端末の装着・ロック・接続状態、通知設定などの影響を受けます。「必ず50分ちょうど」「達成済みなら必ず通知なし」を保証する機能ではありません。</p>
+        <p>iPhone通知のミラー表示とWatch自身が作成した通知は別です。現在のiPhoneアプリは新しい未達通知を作成せず、旧版の既知の予約を起動時に整理します。過去に届いた通知は診断の証拠として残る場合があります。</p>
+        <p>誤通知や通知漏れが続く場合は、<a href="#diagnostics">Watch通知診断</a>を有効にし、発生した日付・時間帯と一緒に記録してください。</p>
+      </section>
+      <section id="refresh">
+        <h2>歩数が更新されないとき</h2>
+        <ol>
+          <li>設定の「歩数ソース」が、確認したい端末になっているか確かめます。</li>
+          <li>その端末のモーション・フィットネスへのアクセス許可を確認します。</li>
+          <li>Watchソースでは、WatchとiPhoneの両方でHourlyStepsを開きます。iPhoneの「更新」を押し、応答待ち・最終更新時刻の表示を確認します。</li>
+          <li>Watchが即時通信できない場合、要求は保留され、次の実行機会に処理される場合があります。ボタンを押しただけで即時更新が保証されるわけではありません。</li>
+          <li>iPhoneソースではiPhoneを持って歩き、必要なら「更新」で再取得します。取得に失敗した場合、保存済みの正常値を保持するため古い値が表示されることがあります。</li>
+        </ol>
+        <p>日付が変わると当日用のデータへ切り替わります。取得可能な歩数がない場合や取得中は、一部の時間帯が未取得になる場合があります。キャッシュがない取得失敗時には数値欄が0表示になることもあるため、状態メッセージも確認してください。</p>
+        <p>Healthアプリや別の歩数アプリは、端末・集計範囲・補正方法が異なるため、HourlyStepsと同じ値になるとは限りません。</p>
+      </section>
+      <section id="widgets">
+        <h2>コンプリケーションとSmart Stack</h2>
+        <h3>文字盤に追加する</h3>
+        <ol>
+          <li>Watchの文字盤を長押しして「編集」を開きます。</li>
+          <li>コンプリケーションの編集画面で対応する位置を選び、HourlyStepsを選択します。</li>
+          <li>Digital Crownを押して編集を終え、文字盤を表示します。</li>
+        </ol>
+        <p>対応する表示位置は文字盤によって異なります。<a href="https://support.apple.com/ja-jp/guide/watch/apd8d0b9c582/watchos">Apple公式：文字盤にコンプリケーションを追加する</a></p>
+        <h3>Smart Stackに追加する</h3>
+        <ol>
+          <li>文字盤からDigital Crownを上方向に回すなどしてSmart Stackを開きます。</li>
+          <li>ウィジェットを長押しして編集し、追加ボタンからHourlyStepsを選びます。</li>
+          <li>必要に応じて固定や並べ替えを行います。</li>
+        </ol>
+        <p>更新時刻や頻度はOSが管理します。常時リアルタイムで更新されるものではありません。<a href="https://support.apple.com/ja-jp/guide/watch/apdecf142fb9/watchos">Apple公式：Smart Stackを使う</a></p>
+      </section>
+      <section id="diagnostics">
+        <h2>Watch通知診断を取得・共有する</h2>
+        <ol>
+          <li>iPhoneのアプリ内「設定」で、「Watch通知診断を記録」をONにします。初期状態ではOFFです。</li>
+          <li>Watchへの設定反映を確認した後、問題が起きた日付・時間帯・通知の見え方をメモします。記録開始前の出来事を完全に復元できる機能ではありません。</li>
+          <li>「Watch診断を取得・再試行」を押します。未接続の場合はWatchアプリを開き、収集状況を確認してください。要求は最大2時間保留されます。</li>
+          <li>「診断情報を共有」を押し、「共有内容を確認」で内容を読みます。「未収集」の場合は、Watch診断が入っていると判断せず再試行してください。</li>
+          <li>「コピー」または「共有…」から利用者自身で共有先を選択します。自動送信は行いません。</li>
+        </ol>
+        <p>記録は最大200イベント・約72時間・容量上限があり、省略される場合があります。収集日時と対象の日付を確認してください。診断内の日時はUTC表記で、日本時間とは9時間ずれます。</p>
+        <p>OSが配信済みとして保持している情報は取得できても、実際に利用者が画面を見た時刻や、Watchへのミラー表示そのものを確定できるとは限りません。利用者のメモと診断記録を分けて伝えてください。</p>
+        <p>診断には時間帯別の歩数・活動時刻が含まれます。共有先を確認し、必要な範囲で提供してください。取り扱いは<a href="../privacy/index.html#diagnostics">プライバシーポリシー</a>をご確認ください。</p>
+      </section>
+      <section id="reset">
+        <h2>設定の初期化と保存データの削除</h2>
+        <dl>
+          <dt>設定だけを初期値に戻す</dt>
+          <dd>アプリ内「設定」の「初期設定に戻す」を選び、確認画面で「戻す」を押します。歩数履歴は消しません。診断記録はOFFになりますが、既存記録の一括消去とは別です。</dd>
+          <dt>診断情報を消す</dt>
+          <dd>「診断情報を消去」を選びます。iPhoneの診断と収集済みWatchレポートを消去し、Watchへも消去を指示します。未接続のWatchは次の接続時に反映されます。記録を続けたくない場合は診断スイッチもOFFにしてください。</dd>
+          <dt>歩数履歴を含むアプリデータを消す</dt>
+          <dd>現在、アプリ内に履歴の一括削除ボタンはありません。iPhoneとWatchの両方からHourlyStepsを削除してください。「Appを取り除く」は保存データを残します。OSの元歩数、バックアップ、共有済み診断は別に扱われます。再インストールすると取得可能な過去歩数が再集計される場合があります。</dd>
+        </dl>
+        <p>詳しくは<a href="../privacy/index.html#deletion">データ削除と許可の撤回</a>、<a href="../privacy/index.html#backup">バックアップについて</a>をご覧ください。</p>
+      </section>
+      <section id="contact">
+        <h2>お問い合わせ</h2>
+        <p>運営者：HourlySteps 開発・運営</p>
+        <p>使い方の質問や不具合の連絡は、HourlySteps専用窓口へメールでお送りください。</p>
+        <p><strong>お問い合わせ：<a href="mailto:hourlysteps@gmail.com">hourlysteps@gmail.com</a></strong></p>
+        <p>リンクからお使いのメールソフトを開けます。開かない場合はアドレスをコピーしてください。Webページからの自動送信はありません。</p>
+        <p>不具合の問い合わせには、次の内容を添えると状況の確認に役立ちます。</p>
+        <ul>
+          <li>アプリのバージョン・ビルド、iPhone／WatchのOSバージョン</li>
+          <li>歩数ソースの設定と、問題が起きた日付・時間帯</li>
+          <li>行った操作と画面の状態。通知の問題では、どの端末で何が表示されたか</li>
+          <li>必要に応じて、内容を確認した診断情報</li>
+        </ul>
+        <p>個人名、位置情報、端末固有IDを添える必要はありません。診断情報の共有は任意です。運営者が受領した診断情報は、不具合調査と問い合わせ対応のみに使用し、原則として受領日から30日以内に削除します。端末内の記録の保持期間とは別です。</p>
+        <h3>共有済み診断情報の削除を依頼する</h3>
+        <p><a href="mailto:hourlysteps@gmail.com">hourlysteps@gmail.com</a>へ、件名を「診断情報の削除依頼」としてご連絡ください。共有日や該当する問い合わせなど、削除対象を識別するために必要な情報をお知らせください。診断情報全体の再送は不要です。</p>
+        <p>アプリ内の「診断情報を消去」は端末内の記録を消す操作で、運営者へ送信済みのコピーを削除する依頼とは別です。詳しくは<a href="../privacy/index.html#diagnostics">診断情報の取り扱い</a>をご確認ください。</p>
+      </section>
+    </article>
+  </main>
+  <footer class="site-footer"><div class="container">
+    <nav class="footer-links" aria-label="フッターナビゲーション"><a href="../index.html">紹介</a><a href="index.html">使い方・サポート</a><a href="../privacy/index.html">プライバシーポリシー</a><a href="#contact">お問い合わせ</a></nav>
+    <p>運営：HourlySteps 開発・運営</p>
+  </div></footer>
+</body>
+</html>
